@@ -1,0 +1,24 @@
+|	time=1797061029
+cd /d "C:\Users\NITIN KISHOOR\Downloads"
+|	time=1797061036
+|s
+|	time=1797061046
+cd /d "D:\"
+|	time=1797061052
+cd /d "D:\APPS"
+|	time=1797061058
+nmap --help
+|	time=1797061118
+gobuster --help
+|	time=1797061134
+cd /d "D:\APPS\canva"
+|	time=1797061136
+ls
+|	time=1797061143
+open c
+|	time=1797061148
+cd /d "C:\"
+|	time=1797061275
+open whireshar
+|	time=1797061283
+d 

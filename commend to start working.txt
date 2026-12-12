@@ -1,0 +1,3 @@
+call "D:\FILES\one mont project\AUTO CMD\run.cmd"
+
+call "<path of folder>\AUTO CMD\run.cmd" 

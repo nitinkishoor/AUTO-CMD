@@ -1,0 +1,7 @@
+echo existing=%AUTOFILL_CHECK%
+python -m pip install pandas
+|d /d "D:\FILES\one mont project\cmd based auto filler\build\test-fixtures\Photos"
+cls
+cd /d "C:\Users\NITIN KISHOOR\Downloads"
+cd /d "D:\FILES\one mont project\cmd based auto filler\build\test-fixtures\Photos"
+ls /b

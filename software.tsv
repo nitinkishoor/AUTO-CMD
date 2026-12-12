@@ -1,0 +1,24 @@
+pip	numpy	NumPy	numpy
+pip	pandas	pandas	pandas
+pip	scikit-learn	scikit-learn	sklearn;scikit learn
+pip	scipy	SciPy	scipy
+pip	matplotlib	Matplotlib	matplotlib
+pip	seaborn	Seaborn	seaborn
+pip	jupyterlab	JupyterLab	jupyter;jupyter lab
+pip	requests	Requests	python requests
+pip	pytest	pytest	pytest
+pip	flask	Flask	python flask
+pip	django	Django	django
+pip	fastapi	FastAPI	fast api
+winget	Insecure.Nmap	Nmap	nmap
+winget	WiresharkFoundation.Wireshark	Wireshark	wireshark
+winget	SQLite.SQLite	SQLite	sqlite;sqlite3
+winget	Oracle.MySQL	MySQL (includes mysqldump)	mysql;mysqldump;sql dump
+winget	PostgreSQL.PostgreSQL.17	PostgreSQL 17 (includes pg_dump)	postgres;postgresql;pg_dump;sql dump
+winget	EclipseAdoptium.Temurin.21.JDK	Temurin JDK 21	java;jdk;java 21
+apt	gobuster	Gobuster	gobuster
+apt	nmap	Nmap	nmap
+apt	wireshark	Wireshark	wireshark
+apt	sqlite3	SQLite	sqlite;sqlite3
+apt	postgresql-client	PostgreSQL client	pg_dump;postgresql client;sql dump
+apt	default-mysql-client	MySQL client	mysqldump;mysql client;sql dump

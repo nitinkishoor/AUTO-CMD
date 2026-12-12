@@ -1,0 +1,30 @@
+# name: Enable automatic suggestions
+# type: boolean
+autosuggest.enable = True
+
+# name: Controls how suggestions are chosen
+# type: string
+autosuggest.strategy = local_autofill
+
+# name: Auto-update the Clink program files
+# type: enum
+# options: off,check,prompt,auto
+clink.autoupdate = off
+
+# name: Save history between sessions
+# type: boolean
+history.save = False
+
+# name: Automatically disable suggestion list after use
+# type: boolean
+suggestionlist.autooff = False
+
+# name: Start with the suggestion list enabled
+# type: boolean
+suggestionlist.default = True
+
+# name: Clink mouse input
+# type: enum
+# options: off,on,auto
+terminal.mouse_input = on
+

@@ -1,0 +1,7 @@
+806c app_context::start_logger  503 ---- 2026/12/12 12:01:34.514 -------------------------------------------------
+806c app_context::start_logger  506 Host process is 'cmd.exe' (pid 32876)
+806c app_context::start_logger  510 DLL path is 'D:\FILES\one mont project\cmd based auto filler\build\dependencies\clink'
+806c app_context::start_logger  513 DLL base is 00007FFB39250000
+806c app_context::start_logger  528 Windows version 10.0.26300 (x64)
+806c app_context::start_logger  530 Clink version 1.9.37.7ac257 (x64)
+806c host_lua::load_scripts    214 Loaded 1 Lua scripts in 0 ms
